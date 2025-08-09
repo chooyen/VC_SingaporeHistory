@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Singapore History</title>
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased">
+
+    <header id="header" class="sticky top-0 z-50 bg-white/80 backdrop-blur-lg shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <i data-lucide="star" class="text-sg-red"></i>
+                <span class="font-bold text-xl font-serif text-gray-900">Singapore History</span>
+            </a>
+            <div class="hidden lg:flex items-center space-x-8 nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="pre_colonial.html" class="nav-link">Pre-colonial</a>
+                <a href="british_rule.html" class="nav-link">British Rule</a>
+                <a href="wwii_occupation.html" class="nav-link">WWII & Occupation</a>
+                <a href="road_to_independence.html" class="nav-link">Road to Independence</a>
+                <a href="modern_metropolis.html" class="nav-link">Modern Metropolis</a>
+                <a href="timeline.html" class="nav-link">Timeline</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+            </div>
+            <button id="mobile-menu-button" class="lg:hidden">
+                <i data-lucide="menu" class="h-6 w-6"></i>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden lg:hidden px-6 pb-4 space-y-2 nav-links">
+             <a href="index.html" class="block nav-link">Home</a>
+             <a href="pre_colonial.html" class="block nav-link">Pre-colonial</a>
+             <a href="british_rule.html" class="block nav-link">British Rule</a>
+             <a href="wwii_occupation.html" class="block nav-link">WWII & Occupation</a>
+             <a href="road_to_independence.html" class="block nav-link">Road to Independence</a>
+             <a href="modern_metropolis.html" class="block nav-link">Modern Metropolis</a>
+             <a href="timeline.html" class="block nav-link">Timeline</a>
+             <a href="gallery.html" class="block nav-link">Gallery</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 mb-4 text-center">Gallery: A Visual Journey Through Time</h1>
+            <p class="text-lg text-gray-600 mb-12 text-center">A curated collection of images charting Singapore's history.</p>
+            
+            <div id="gallery-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <p>&copy; 2025 Singapore History Project. A tribute to the nation.</p>
+            <p class="text-sm text-gray-400 mt-2">All images are for educational purposes and belong to their respective owners.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" type="module"></script>
+    <script src="gallery_script.js" type="module"></script>
+</body>
+</html>
